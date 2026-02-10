@@ -1,0 +1,34 @@
+body {
+    margin: 0;
+    padding: 0;
+    /* Caminho para a imagem que você vai subir */
+    background-image: url('background.png'); 
+    background-size: cover;
+    background-position: center top;
+    background-attachment: fixed;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Camada opcional para escurecer um pouco o fundo e destacar o chat */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.1);
+    z-index: -1;
+}
+
+/* Customização para remover o roxo e usar o azul da B3 no widget */
+:root {
+    --b3-blue: #002c5f;
+}
+
+/* Tenta forçar a cor azul no botão e cabeçalho do widget Five9 */
+[class*="five9"] .five9-button-begin, 
+[class*="five9"] .five9-chat-header {
+    background-color: var(--b3-blue) !important;
+    color: white !important;
+}

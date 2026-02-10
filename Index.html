@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B3 - Atendimento Digital</title>
+    
+    <script src="https://cdn.prod.us.five9.net/static/stable/chat/wrapper/index.js"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="overlay"></div>
+
+    <script>
+      F9.Chat.Wrapper.init({
+        cdn: 'prod',
+        integrationId: '915e768c-c863-40e7-9831-b41ea72936cd',
+        chatDeploymentId : '888a09d0-6cf5-4dac-94c5-c4f6bb676e36'
+      });
+    </script>
+
+    <script>
+      setInterval(() => {
+        const welcome = document.querySelector('.five9-text-welcome');
+        if (welcome && welcome.innerText !== "Bem-vindo!") {
+          welcome.innerText = "Bem-vindo!";
+          const subtitle = document.querySelector('.five9-text-subtitle');
+          if (subtitle) subtitle.innerText = "Por favor, preencha os dados abaixo.";
+        }
+      }, 500);
+    </script>
+</body>
+</html>
